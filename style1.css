@@ -1,0 +1,71 @@
+body{
+background: linear-gradient(deeppink,deepskyblue,purple);
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+font-family:fantasy;
+color: #ffff;
+box-shadow: 0 0 10px 5px  slateblue;
+border-radius: 30px;
+letter-spacing: 3px;
+}
+h1{
+text-shadow: 5px 2px 0px magenta;
+box-shadow: 5px 4px 5px darkred;
+border-radius: 12px ;
+}
+#img-2{
+border-radius:300%;
+width: 150px;
+height: 150px;
+border: 5px solid purple;
+}
+#img-5{
+width: 420px;
+height: 400px;
+background-image: url(./images/image.png);
+background-size: cover;
+border: 5px solid darkred;
+cursor: pointer;
+}
+#img-5:hover{
+background-image: url(./images/image\ copy.png);
+background-repeat: no-repeat;
+}
+#img-6{
+width: 420px;
+height: 400px;
+background-image: url(./images/cf06786e0337d5291b871545b75a269e.jpg);
+background-size: cover;
+border: 5px solid darkviolet;
+cursor: pointer;
+}
+#img-6:hover{
+background-image: url(./images/5e984a17c2f2b8641682c5ba7fe22757.jpg);
+background-repeat: no-repeat;
+}
+#img-1{
+width: 420px;
+height: 400px;
+background-image: url(./images/909082c7152c4aa557c4133ad63f7cf5.jpg);
+background-size: cover;
+border: 5px solid black;
+cursor: pointer;
+}
+#img-1:hover{
+background-image: url(./images/01b44ae67380d4342a5b0d271186826d.jpg);
+background-repeat: no-repeat;
+}
+#img-3{
+width: 420px;
+height: 400px;
+background-image: url(.//images/5a45c6068bf211413658e9f2b1fee2cc.jpg);
+background-size: cover;
+border: 5px solid mediumpurple;
+cursor: pointer;
+}
+#img-3:hover{
+background-image: url(./images/b07fc5f1ef997236e6d7bc3823976375.jpg);
+background-repeat: no-repeat;
+}
